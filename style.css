@@ -1,0 +1,112 @@
+body {
+    background-color: #2e221c;
+    color: #f2e6d8;
+    font-family: "Georgia", serif;
+    margin: 0;
+    padding: 20px;
+}
+
+h1, h2 {
+    text-align: center;
+    color: #d7b28a;
+    text-transform: uppercase;
+    border-bottom: 2px solid #8b5e3c;
+    padding-bottom: 10px;
+}
+
+form {
+    width: 400px;
+    margin: 0 auto;
+    padding: 25px;
+    background: rgba(255, 255, 255, 0.06);
+    border-radius: 15px;
+    border: 1px solid rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(8px);
+    border: 4px double #7a5b3a;
+    border-radius: 18px;
+}
+
+
+input {
+    width: 90%;
+    padding: 10px;
+    margin-bottom: 10px;
+    background-color: #251b16;
+    color: #f2e6d8;
+    border: 1px solid #8b5e3c;
+    border-radius: 6px;
+}
+
+#search-input {
+    width: 300px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: #3c2f27;
+    color: #f2e6d8;
+    border: 2px solid #8b5e3c;
+    border-radius: 8px;
+    text-align: center;
+}
+
+#movie-list {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.movie-item {
+    background-color: #3c2f27;
+    width: 250px;
+    margin: 15px;
+    padding: 15px;
+    border: 2px solid #8b5e3c;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.movie-item strong {
+    display: block;
+    font-size: 20px;
+    color: #e8c9a9;
+    margin-bottom: 5px;
+    text-decoration: underline;
+    text-decoration-color: #8b5e3c;
+}
+
+#search-input {
+    display: block;
+    width: 300px;
+    margin: 20px auto; 
+    padding: 10px;
+    background-color: #3c2f27;
+    color: #f2e6d8;
+    border: 2px solid #8b5e3c;
+    border-radius: 8px;
+    text-align: center;
+}
+
+button {
+    background-color: #8b5e3c;
+    color: #fdf7f0;
+    border: none;
+    padding: 8px 15px;
+    cursor: pointer;
+    border-radius: 6px;
+    font-family: "Georgia", serif;
+}
+
+button:hover {
+    background-color: #a97a55;
+}
+
+form button {
+    width: 100%;
+    margin-top: 10px;
+    background-color: #a97a55;
+}
+
+hr {
+    border: 0;
+    border-top: 1px solid #8b5e3c;
+    margin: 30px 0;
+}
